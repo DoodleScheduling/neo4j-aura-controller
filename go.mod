@@ -6,7 +6,7 @@ require (
 	github.com/fluxcd/pkg/runtime v0.124.0
 	github.com/go-logr/logr v1.4.4
 	github.com/oapi-codegen/runtime v1.10.0
-	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/ginkgo/v2 v2.40.1
 	github.com/onsi/gomega v1.47.2
 	github.com/spf13/pflag v1.1.0
 	github.com/tj/assert v0.0.3
